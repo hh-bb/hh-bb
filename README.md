@@ -15,4 +15,4 @@ SQL · Power BI · Python · Qlik Sense
 - [oddsconv](https://github.com/hh-bb/oddsconv): odds conversion and margin removal
 - [fetchcache](https://github.com/hh-bb/fetchcache): pin public datasets by hash
 
-Writing at [hh-bb.github.io](https://hh-bb.github.io)
+[My blog](https://hh-bb.github.io)
